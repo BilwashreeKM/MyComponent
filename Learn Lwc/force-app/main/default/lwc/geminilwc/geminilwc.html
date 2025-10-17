@@ -1,0 +1,26 @@
+<template>
+    <lightning-card title="Gemini AI Demo" icon-name="utility:bot">
+        <div class="slds-p-around_medium">
+            <lightning-textarea
+                label="Enter your prompt"
+                value={prompt}
+                onchange={handlePromptChange}
+                placeholder="Type something for Gemini AI..."
+            ></lightning-textarea>
+
+            <lightning-button
+                label="Send to Gemini"
+                variant="brand"
+                class="slds-m-top_small"
+                onclick={handleSend}
+            ></lightning-button>
+
+            <template if:true={response}>
+                <div class="slds-m-top_medium response-box">
+                    <h3 class="slds-text-heading_small">Response:</h3>
+                    <p>{response}</p>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

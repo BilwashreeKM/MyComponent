@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Student Registration">
+        <div class="slds-p-around_medium">
+            <lightning-input label="Student Name" value={studentName} onchange={handleNameChange}></lightning-input>
+            <lightning-input label="Email" value={email} onchange={handleEmailChange}></lightning-input>
+            <lightning-input label="Age" type="number" value={age} onchange={handleAgeChange}></lightning-input>
+            <lightning-input label="Course Id" value={courseId} onchange={handleCourseChange}></lightning-input>
+
+            <lightning-button label="Save" variant="brand" onclick={saveStudent}></lightning-button>
+        </div>
+    </lightning-card>
+</template>

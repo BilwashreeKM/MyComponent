@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Student Registration">
+        <lightning-input label="Name" value={name} onchange={handleChange} data-field="Name"></lightning-input>
+        <lightning-input type="number" label="Age" value={age} onchange={handleChange} data-field="Age__c"></lightning-input>
+        <lightning-input type="email" label="Email" value={email} onchange={handleChange} data-field="Email__c"></lightning-input>
+
+        <lightning-combobox
+            label="Course"
+            value={courseId}
+            options={courseOptions}
+            onchange={handleCourseChange}>
+        </lightning-combobox>
+
+        <lightning-button variant="brand" label="Save" onclick={saveStudent}></lightning-button>
+    </lightning-card>
+</template>

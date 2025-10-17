@@ -1,0 +1,41 @@
+<template>
+    <lightning-card title="Student Registration" icon-name="standard:student">
+        <div class="slds-p-around_medium">
+            <lightning-input
+                label="Student Name"
+                value={studentName}
+                onchange={handleChange}
+                name="name">
+            </lightning-input>
+
+            <lightning-input
+                label="Email"
+                value={studentEmail}
+                onchange={handleChange}
+                name="email">
+            </lightning-input>
+
+            <lightning-input
+                type="number"
+                label="Age"
+                value={studentAge}
+                onchange={handleChange}
+                name="age">
+            </lightning-input>
+
+            <lightning-button
+                variant="brand"
+                label="Save"
+                onclick={handleSave}>
+            </lightning-button>
+
+            <template if:true={errorMessage}>
+                <p style="color:red; font-weight:bold;">{errorMessage}</p>
+            </template>
+
+            <template if:true={successMessage}>
+                <p style="color:green; font-weight:bold;">{successMessage}</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

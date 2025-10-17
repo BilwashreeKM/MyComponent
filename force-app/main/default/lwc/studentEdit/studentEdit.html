@@ -1,0 +1,10 @@
+<template>
+    <lightning-card title="Edit Student">
+        <lightning-input label="Name" value={name} onchange={handleChange} data-field="Name"></lightning-input>
+        <lightning-input type="number" label="Age" value={age} onchange={handleChange} data-field="Age__c"></lightning-input>
+        <lightning-input type="email" label="Email" value={email} onchange={handleChange} data-field="Email__c"></lightning-input>
+
+        <lightning-button variant="brand" label="Update" onclick={updateStudent}></lightning-button>
+        <lightning-button label="Cancel" onclick={cancelEdit}></lightning-button>
+    </lightning-card>
+</template>

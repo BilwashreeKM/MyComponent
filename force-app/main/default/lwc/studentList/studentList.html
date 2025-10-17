@@ -1,0 +1,10 @@
+<template>
+    <lightning-card title="All Students">
+        <lightning-datatable
+            key-field="Id"
+            data={students}
+            columns={columns}
+            onrowaction={handleRowAction}>
+        </lightning-datatable>
+    </lightning-card>
+</template>

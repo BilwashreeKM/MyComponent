@@ -1,0 +1,22 @@
+<template>
+    <div>
+        <template for:each={student} for:item="stu">
+            <div key={stu.id}>
+                <div class="student">
+                <p>{stu.name}</p>
+                <p>---</p>
+                <p>{stu.age}</p>
+                <p>---</p>
+                <p>{stu.id}</p>
+                <p>---</p>
+                <p>{stu.state}</p>
+                
+                </div>
+            </div>
+        </template>
+       
+    </div>
+</template>
+
+
+

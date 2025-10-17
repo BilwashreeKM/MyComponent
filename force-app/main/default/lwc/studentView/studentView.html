@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="Student Details">
+        <p><b>Name:</b> {student.Name}</p>
+        <p><b>Email:</b> {student.Email__c}</p>
+        <p><b>Age:</b> {student.Age__c}</p>
+        <p><b>Course:</b> {student.Course__c}</p>
+
+        <lightning-button label="Edit" onclick={editStudent}></lightning-button>
+        <lightning-button label="Delete" onclick={deleteStudent}></lightning-button>
+    </lightning-card>
+</template>

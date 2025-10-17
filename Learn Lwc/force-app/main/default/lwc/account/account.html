@@ -1,0 +1,32 @@
+<template>
+    <lightning-card title="Account Manager">
+        <div class="slds-m-around_medium">
+
+            <!-- Create Account Form -->
+            <lightning-input label="Account Name" value={accName} onchange={handleName}></lightning-input>
+            <lightning-input label="Phone" value={phone} onchange={handlePhone}></lightning-input>
+            <lightning-input label="Industry" value={industry} onchange={handleIndustry}></lightning-input>
+
+            <lightning-button class="slds-m-top_small" label="Create Account" onclick={createAccount}></lightning-button>
+
+            <hr />
+
+            <!-- Accounts List -->
+            <template if:true={accounts}>
+                <lightning-datatable
+                    key-field="Id"
+                    data={accounts}
+                    columns={columns}
+                    draft-values={draftValues}
+                    onsave={handleSave}
+                    onrowaction={handleRowAction}
+                    hide-checkbox-column="true">
+                </lightning-datatable>
+            </template>
+
+            <template if:true={message}>
+                <p class="slds-text-color_success">{message}</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>
